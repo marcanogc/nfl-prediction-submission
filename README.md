@@ -83,5 +83,5 @@ https://raw.githubusercontent.com/marcanogc/nfl-prediction-submission/submission
 - Pseudo-labeling ajuda a empurrar um pouco mais alto
 
 ---
-**Autor**: OpenHands AI
+**Autor**: Gabriel Marcano
 **Data**: Maio 2026
